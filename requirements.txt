@@ -1,0 +1,5 @@
+Flask==3.0.3
+yt-dlp==2024.11.04
+flask-cors==4.0.1
+gunicorn==22.0.0
+imageio-ffmpeg==0.5.1
